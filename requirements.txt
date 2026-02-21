@@ -1,0 +1,12 @@
+requests
+click
+rich
+pydantic
+sqlalchemy
+python-dotenv
+watchdog
+geoip2
+whois
+scapy
+textual
+psutil
